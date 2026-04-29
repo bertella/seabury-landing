@@ -1,0 +1,17 @@
+
+{
+  "placeholderImages": [
+    {
+      "id": "hero-aviation",
+      "description": "Modern cockpit of a commercial aircraft",
+      "imageUrl": "https://picsum.photos/seed/aviation1/1920/1080",
+      "imageHint": "cockpit aircraft"
+    },
+    {
+      "id": "engineering-service",
+      "description": "Engineers working on a jet engine",
+      "imageUrl": "https://picsum.photos/seed/aviation2/800/600",
+      "imageHint": "aircraft engine"
+    }
+  ]
+}
