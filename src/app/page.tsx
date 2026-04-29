@@ -2,7 +2,7 @@
 'use client';
 
 import React, { useState } from 'react';
-import { Navbar } from '@/components/landing/Navbar';
+import Navbar from '@/components/landing/Navbar';
 import { Hero } from '@/components/landing/Hero';
 import { Features } from '@/components/landing/Features';
 import { CTASection } from '@/components/landing/CTASection';

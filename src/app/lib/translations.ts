@@ -1,13 +1,22 @@
-
 export type Language = 'en' | 'es';
-
 export const translations = {
   en: {
     nav: {
-      solutions: 'Solutions',
-      fleetSupport: 'Fleet Support',
-      company: 'Company',
+      home: 'Home',
+      products: 'Products',
+      digitalTrans: 'Digital Transformation',
+      areas: 'Areas',
+      certs: 'Certifications & Memberships',
+      about: 'About Us',
       cta: 'Request Demo',
+      // Sub-items de Productos
+      fleet: 'Fleet Management',
+      mro: 'MRO Solutions',
+      compliance: 'Regulatory & Compliance',
+      // Sub-items de Áreas
+      commercial: 'Commercial',
+      ops: 'Operations',
+      engineering: 'Engineering',
     },
     hero: {
       title: 'Aviation Intelligence Redefined',
@@ -48,10 +57,21 @@ export const translations = {
   },
   es: {
     nav: {
-      solutions: 'Soluciones',
-      fleetSupport: 'Soporte de Flota',
-      company: 'Empresa',
+      home: 'Inicio',
+      products: 'Productos',
+      digitalTrans: 'Transformación Digital',
+      areas: 'Áreas',
+      certs: 'Certificaciones y Membresías',
+      about: 'Acerca de Nosotros',
       cta: 'Solicitar Demo',
+      // Sub-items de Productos
+      fleet: 'Fleet Management',
+      mro: 'MRO Solutions',
+      compliance: 'Regulatory & Compliance',
+      // Sub-items de Áreas
+      commercial: 'Comercial',
+      ops: 'Operaciones',
+      engineering: 'Ingeniería',
     },
     hero: {
       title: 'Inteligencia Aeronáutica Redefinida',

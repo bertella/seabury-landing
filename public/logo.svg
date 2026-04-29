@@ -1,0 +1,24 @@
+<svg width="255" height="100" viewBox="0 0 200 80" xmlns="http://www.w3.org/2000/svg">
+  <style>
+    .navy { fill: #1E3F6E; }
+    .orange { fill: #F05A28; }
+    .serif { font-family: 'Times New Roman', serif; font-weight: 700; }
+    .sans { font-family: Arial, Helvetica, sans-serif; }
+  </style>
+
+<text x="10" y="34" class="navy serif" font-size="28" letter-spacing="1.2">SEABURY</text>
+
+  <!-- símbolo ® -->
+
+  <g transform="translate(156,6)">
+    <circle cx="0" cy="0" r="3" fill="none" stroke="#1E3F6E" stroke-width="0.8"/>
+    <text x="-1.6" y="1.6" font-size="4" font-family="Arial, Helvetica, sans-serif" fill="#1E3F6E">R</text>
+  </g>
+
+<text x="10" y="48" class="orange sans" font-size="14" letter-spacing="0.6">Solutions</text>
+
+  <g transform="translate(92,38)">
+    <path d="M-6,10 L16,10 C20,11 24,6 28,2 L6,2 C2,2 -2,6 -6,10 Z" class="orange"/>
+    <path d="M54,-2 L32,-2 C28,-2 24,2 20,6 L42,6 C46,6 50,2 54,-2 Z" class="navy"/>
+  </g>
+</svg>
